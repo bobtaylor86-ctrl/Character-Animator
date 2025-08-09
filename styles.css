@@ -448,6 +448,13 @@ html {
 }
 
 /* Custom Scrollbar */
+/* Firefox */
+html {
+    scrollbar-width: thin; /* auto | thin | none */
+    scrollbar-color: #E97451 rgba(255, 255, 255, 0.1); /* thumb | track */
+}
+
+/* Chrome, Edge, Safari */
 ::-webkit-scrollbar {
     width: 8px;
 }
@@ -457,10 +464,10 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.3);
+    background-color: #E97451; /* match header name color */
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: rgba(255, 255, 255, 0.5);
-} 
+    background-color: #ff8f6f;
+}
